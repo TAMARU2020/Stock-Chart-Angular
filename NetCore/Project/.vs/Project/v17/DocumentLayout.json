@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\LENOVO\\Documents\\\u05EA\u05DB\u05E0\u05D5\u05EA\\Angular\\Project\\NetCore\\Project\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{10AB9840-A9A1-41E1-96B3-54BD2DAC97F4}|Project\\Project.csproj|c:\\users\\lenovo\\documents\\\u05EA\u05DB\u05E0\u05D5\u05EA\\angular\\project\\netcore\\project\\project\\controllers\\stockcontroller.cs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{10AB9840-A9A1-41E1-96B3-54BD2DAC97F4}|Project\\Project.csproj|solutionrelative:project\\controllers\\stockcontroller.cs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10AB9840-A9A1-41E1-96B3-54BD2DAC97F4}|Project\\Project.csproj|c:\\users\\lenovo\\documents\\\u05EA\u05DB\u05E0\u05D5\u05EA\\angular\\project\\netcore\\project\\project\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{10AB9840-A9A1-41E1-96B3-54BD2DAC97F4}|Project\\Project.csproj|solutionrelative:project\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Documents\\\u05EA\u05DB\u05E0\u05D5\u05EA\\Angular\\Project\\NetCore\\Project\\Project\\Program.cs",
+              "RelativeDocumentMoniker": "Project\\Program.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Documents\\\u05EA\u05DB\u05E0\u05D5\u05EA\\Angular\\Project\\NetCore\\Project\\Project\\Program.cs",
+              "RelativeToolTip": "Project\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-22T15:05:32.996Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "StockController.cs.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Documents\\\u05EA\u05DB\u05E0\u05D5\u05EA\\Angular\\Project\\NetCore\\Project\\Project\\Controllers\\StockController.cs.cs",
+              "RelativeDocumentMoniker": "Project\\Controllers\\StockController.cs.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Documents\\\u05EA\u05DB\u05E0\u05D5\u05EA\\Angular\\Project\\NetCore\\Project\\Project\\Controllers\\StockController.cs.cs",
+              "RelativeToolTip": "Project\\Controllers\\StockController.cs.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA8AAAA5AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-22T14:51:11.884Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
