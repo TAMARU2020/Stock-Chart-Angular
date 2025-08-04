@@ -1,0 +1,14 @@
+<h2 class="title">Apple, Google, Microsoft - גרף מניות </h2>
+<div class="graph-container">
+<div class="buttons">
+  <button (click)="changeRange('3months')" [class.active]="selectedRange === '3months'">3 חודשים</button>
+  <button (click)="changeRange('month')" [class.active]="selectedRange === 'month'">חודש</button>
+  <button (click)="changeRange('week')" [class.active]="selectedRange === 'week'">שבוע</button>
+</div>
+
+<canvas baseChart
+  [data]="graphData"
+  [options]="graphOptions"
+  [type]="'line'">
+</canvas>
+</div>
