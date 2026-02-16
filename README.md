@@ -21,31 +21,6 @@ A dynamic and interactive stock chart project built with Angular and .NET, displ
 
 ---
 
-## 🚀 Getting Started
-
-### Prerequisites
-
-- Node.js and Angular CLI installed
-- .NET SDK installed
-- Alpha Vantage API Key (set as environment variable)
-
-### Running Locally
-
-1. Clone the repository:
-```bash
-git clone https://github.com/TAMARU2020/Stock-Chart-Angular.git
-
-2. Navigate to the backend folder and run:
-
-dotnet run
-
-
-3. Navigate to the frontend folder and run:
-
-ng serve
-
-Open your browser at http://localhost:4200
-
 ## ⚡ Challenges
 
 - Integrating the frontend with an external API in real-time
@@ -61,11 +36,13 @@ Open your browser at http://localhost:4200
 
 ---
 
-## 🖼️ Screenshots
-![Stock Chart](screenshots/chart.png)
-
-##📈 Future Improvements
+## 📈 Future Improvements
 
 Allow the user to select additional stocks
 Add historical data comparison
 Deploy live demo for public access
+
+---
+
+## 🖼️ Screenshots
+![Stock Chart](screenshots/chart.png)
